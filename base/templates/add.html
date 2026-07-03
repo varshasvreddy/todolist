@@ -1,0 +1,11 @@
+{% extends "main.html" %}
+{% block content %}
+<form method="POST">
+    {% csrf_token %}
+    <label>title</label>
+    <input type="text" name="title" placeholder="Enter task title" required>
+    <label>desc</label>
+    <textarea name="description" placeholder="Enter task description" required></textarea>
+    <button type="submit">Add Task</button>
+</form>
+{% endblock %}
